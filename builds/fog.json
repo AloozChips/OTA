@@ -1,0 +1,24 @@
+{
+  "response": [
+    {
+      "maintainer": "𝙰𝚛𝚊𝚗𝚢𝚊🧃",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "Redmi 10C",
+      "filename": "EvolutionX-17.0-20261208-fog-12.5-Vanilla-Unofficial.zip",
+      "download": "https://sourceforge.net/projects/aloozchips-builds/files/EvoX/fog-wind-rain/EvolutionX-17.0-20261208-fog-12.5-Vanilla-Unofficial.zip/download",
+      "timestamp": 1796745916,
+      "md5": "83919571968303bcc500f4938d21aa07",
+      "sha256": "2a897107812cad9ed6995094060b017be32fb6548b2643a01ee85919202e8725",
+      "size": 1552967626,
+      "version": "12.5",
+      "buildtype": "user",
+      "forum": "https://t.me/EatAloozChips",
+      "firmware": "https://xmfirmwareupdater.com/firmware/fog/stable/V14.0.9.0.TGEMIXM",
+      "paypal": "https://pathaopay.me/Aranya",
+      "github": "https://github.com/AloozChips",
+      "initial_installation_images": [],
+      "extra_images": []
+    }
+  ]
+}
