@@ -1,3 +1,9 @@
+December 08, 2026
+- Updated to EvolutionX 12.5
+- December 2026 Security Patch
+- Switch to nonKSU
+- Updated prebuilt kernel
+
 November 06, 2026
 - Updated to EvolutionX 12.4
 - Initial A17 Build
